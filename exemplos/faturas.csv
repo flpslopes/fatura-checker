@@ -1,0 +1,11 @@
+data,fornecedor,documento,valor,categoria
+2026-12-01,Hotel Mar Azul,HOSP-1042,850.00,hospedagem
+2026-12-02,Transporte Vale,TR-2210,320.50,transporte
+2026-12-03,Hotel Mar Azul,HOSP-1042,850.00,hospedagem
+2026-12-04,Restaurante Sabor,ALIM-778,"1.240,90",alimentacao
+2026-12-05,Transporte Vale,TR-2210,302.50,transporte
+2026-12-06,Companhia Aerea Sul,AER-9917,2100.00,passagem
+2026-12-07,Companhia Aerea Sul,AER-9917,2100.00,passagem
+2026-12-08,Fornecedor Sem Valor,NF-0001,,servicos
+2026-12-09,Locadora Rodar,LOC-553,0,transporte
+2026-12-10,Papelaria Central,NF-8812,459.99,material
